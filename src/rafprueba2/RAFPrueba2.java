@@ -17,7 +17,7 @@ public class RAFPrueba2 {
         //ola
         Scanner scn = new Scanner(System.in);
         
-        
+        RAFlogica ola = new RAFlogica();
         int op = 4;
 
         do{
@@ -39,16 +39,19 @@ public class RAFPrueba2 {
             switch(op){
                 case 1:
                     
+                     System.out.print("Ingresa la nueva tarea: ");
+                    String nuevaTarea = scn.nextLine();
+                   RAFlogica.agregartarea(nuevaTarea);
                     break;
                 case 2:
-                    
+                     RAFlogica.mostrarTarea();
                     break;
                 case 3:
                     
                     System.out.println("ingrese el numero de tarea a completar");
                     int NumTarea= scn.nextInt();
                     
-                    
+                    RAFlogica.completarTarea(NumTarea);
                     break;
                 case 4:
                     
